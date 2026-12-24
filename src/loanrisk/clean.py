@@ -29,7 +29,7 @@ def normalise_region(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def drop_invalid_rows(df: pd.DataFrame) -> pd.DataFrame:
-    """Remove rows whose age or income cannot be real."""
+    """Remove rows whose age is invalid or income is negative."""
     ok = df["age"].between(18, 100) & ~(df["income"] < 0)
     return df.loc[ok].reset_index(drop=True)
 
