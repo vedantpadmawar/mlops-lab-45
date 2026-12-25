@@ -36,6 +36,7 @@ def test_normalise_region_fixes_case_and_spaces(raw):
     out = normalise_region(raw)
     assert out["region"].tolist() == ["North", "West", "Unknown", "East"]
 
+
 # Example 2
 def test_clean_handles_incoming_batch():
     out = clean(pd.read_csv(INCOMING))
