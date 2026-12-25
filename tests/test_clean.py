@@ -35,6 +35,7 @@ def raw():
 def test_normalise_region_fixes_case_and_spaces(raw):
     out = normalise_region(raw)
     assert out["region"].tolist() == ["North", "West", "Unknown", "East"]
+    assert False, "Temporary failure to verify GitHub Actions"
 
 
 # Example 2
