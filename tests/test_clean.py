@@ -34,7 +34,7 @@ def raw():
 # Example 1
 def test_normalise_region_fixes_case_and_spaces(raw):
     out = normalise_region(raw)
-    assert False, "Temporary CI failure"
+    assert out["region"].tolist() == ["North", "West", "Unknown", "East"]
 
 # Example 2
 def test_clean_handles_incoming_batch():
